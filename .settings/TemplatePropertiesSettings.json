@@ -1,0 +1,1 @@
+{"Workflows":[{"FilePath":"TestCase.xaml","Activities":[]},{"FilePath":"Reusable/TakeScreenshot.xaml","Activities":[]},{"FilePath":"Framework/FinalizeTestRun.xaml","Activities":[]},{"FilePath":"Reusable/CleanupDataFolders.xaml","Activities":[]},{"FilePath":"Hooks/TearDown.xaml","Activities":null},{"FilePath":"Reusable/SMTP_SendEmail.xaml","Activities":[]}]}

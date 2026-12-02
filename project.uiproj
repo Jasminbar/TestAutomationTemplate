@@ -1,0 +1,6 @@
+{
+  "Name": "TestAutomationTemplate",
+  "ProjectType": "Tests",
+  "Description": "Test Automation Template",
+  "MainFile": "Main.xaml"
+}
